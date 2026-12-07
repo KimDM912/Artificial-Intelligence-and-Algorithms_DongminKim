@@ -1,0 +1,2 @@
+/tmp/waam_transformer_w3t6s_pm/seed47.pt
+SHA256 23af7a27428cb0048794f1c676a893a5bb26b701fce9c74f2b4974b31edc82a3

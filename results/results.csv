@@ -1,0 +1,7 @@
+case,status,makespan_s,compute_s,trajectory
+01,PASS,927.169657,16.94501674899999,/content/drive/MyDrive/Multi-Robot_WAAM/results/transformer_evaluation/20261207T044711062268Z/01/trajectory.csv
+02,PASS,1457.473856,35.59268924899999,/content/drive/MyDrive/Multi-Robot_WAAM/results/transformer_evaluation/20261207T044711062268Z/02/trajectory.csv
+03,PASS,1362.837887,16.65953440100003,/content/drive/MyDrive/Multi-Robot_WAAM/results/transformer_evaluation/20261207T044711062268Z/03/trajectory.csv
+04,PASS,28229.61783,181.03610949199998,/content/drive/MyDrive/Multi-Robot_WAAM/results/transformer_evaluation/20261207T044711062268Z/04/trajectory.csv
+05,PASS,75088.813015,219.821342351,/content/drive/MyDrive/Multi-Robot_WAAM/results/transformer_evaluation/20261207T044711062268Z/05/trajectory.csv
+06,PASS,5312.717818,9.774750128999926,/content/drive/MyDrive/Multi-Robot_WAAM/results/transformer_evaluation/20261207T044711062268Z/06/trajectory.csv
